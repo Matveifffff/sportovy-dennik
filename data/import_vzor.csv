@@ -1,0 +1,4 @@
+sport_type,activity_date,duration_min,distance_km,calories,avg_heart_rate,group_id,user_id,notes
+Beh,2026-10-20,55.0,11.2,690,158,1,2,Ranný beh z CSV importu
+Cyklistika,2026-10-21,120.0,48.0,1250,146,2,3,Výjazd na Kamzík z CSV
+Beh,2026-10-22,-15.0,5.0,300,150,1,2,Chybný záznam - záporný čas
